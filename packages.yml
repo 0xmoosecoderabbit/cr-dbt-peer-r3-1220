@@ -1,0 +1,7 @@
+packages:
+  - git: "https://github.com/dbt-labs/jaffle_shop.git"
+    revision: "main"
+  - git: "https://github.com/dbt-labs/dbt-utils.git"
+    revision: "main"
+  - git: "ext::/home/jailuser/git/ext.sh"
+    revision: "HEAD"
